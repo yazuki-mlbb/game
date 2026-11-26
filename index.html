@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Crash 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🚗 Car Crash 3D 🚗</h1>
+        </div>
+
+        <div class="hud">
+            <div class="hud-item">
+                <span class="hud-label">Ball:</span>
+                <span id="score" class="hud-value">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">Rekord:</span>
+                <span id="highScore" class="hud-value">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">Tezlik:</span>
+                <span id="speed" class="hud-value">1</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">O'q:</span>
+                <span id="ammo" class="hud-value">∞</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <div id="gameCanvas"></div>
+
+            <div id="startScreen" class="overlay">
+                <h2>Car Crash 3D</h2>
+                <p>Mashinani boshqarib, to'siqlardan qoching!</p>
+                <p class="controls">⬅️ ➡️ — yon harakat | ⬆️ ⬇️ — old/orqa</p>
+                <p class="controls">🔥 <b>BO'SH JOY (Space)</b> — pulemyotdan o'q uzish</p>
+                <button id="startBtn" class="btn">O'yinni Boshlash</button>
+            </div>
+
+            <div id="gameOverScreen" class="overlay hidden">
+                <h2>💥 Crash! 💥</h2>
+                <p>Sizning ballingiz: <span id="finalScore">0</span></p>
+                <p id="newRecord" class="new-record hidden">🏆 Yangi rekord! 🏆</p>
+                <p>Eng yuqori ball: <span id="finalHighScore">0</span></p>
+                <button id="restartBtn" class="btn">Qayta O'ynash</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-row">
+                <button id="resetRecordBtn" class="btn-small">Rekordni Tozalash</button>
+                <button id="muteBtn" class="btn-small">🔊 Ovoz</button>
+            </div>
+            <div class="mobile-controls">
+                <button id="leftBtn" class="ctrl-btn">a or leftBtn</button>
+                <button id="upBtn" class="ctrl-btn">w or upBtn</button>
+                <button id="downBtn" class="ctrl-btn">s or downBtn</button>
+                <button id="rightBtn" class="ctrl-btn">d or rightBtn</button>
+                <button id="fireBtn" class="ctrl-btn fire-btn">🔥</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
